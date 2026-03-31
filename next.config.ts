@@ -1,9 +1,13 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  turbopack: {}, // disables the conflict error
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  webpack: (config, { isServer }) => {
+    return config;
+  },
+  turbopack: {},
 };
 
-module.exports = nextConfig;
+export default nextConfig;
 
 const withPWA = require("next-pwa")({
   dest: "public",

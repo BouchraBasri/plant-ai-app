@@ -1,10 +1,9 @@
 {
-  "name": "Plant Disease AI",
-  "short_name": "Plant AI",
-  "description": "كاشف أمراض النباتات",
+  "name": "Plant AI App",
+  "short_name": "PlantAI",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f0fdf4",
+  "background_color": "#ffffff",
   "theme_color": "#16a34a",
   "icons": [
     {

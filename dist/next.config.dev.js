@@ -1,17 +1,8 @@
 "use strict";
 
+/** @type {import('next').NextConfig} */
 var nextConfig = {
-  turbopack: {}
+  reactStrictMode: true
 };
 module.exports = nextConfig;
-
-var withPWA = require("next-pwa")({
-  dest: "public",
-  register: true,
-  skipWaiting: true
-});
-
-module.exports = withPWA({
-  reactStrictMode: true
-});
 //# sourceMappingURL=next.config.dev.js.map

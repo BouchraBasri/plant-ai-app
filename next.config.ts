@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  allowedDevOrigins: ['192.168.1.129'],
+  turbopack: {}, // disables the conflict error
 };
 
 module.exports = nextConfig;
@@ -14,3 +14,4 @@ const withPWA = require("next-pwa")({
 module.exports = withPWA({
   reactStrictMode: true,
 });
+

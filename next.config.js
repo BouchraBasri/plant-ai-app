@@ -1,13 +1,8 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  webpack: (config, { isServer }) => {
-    return config;
-  },
+const nextConfig = {
   turbopack: {},
 };
 
-export default nextConfig;
+module.exports = nextConfig;
 
 const withPWA = require("next-pwa")({
   dest: "public",
